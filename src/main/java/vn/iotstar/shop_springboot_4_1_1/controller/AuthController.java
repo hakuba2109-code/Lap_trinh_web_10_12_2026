@@ -44,8 +44,4 @@ public class AuthController {
         return "redirect:/login";
     }
 
-    @GetMapping("/")
-    public String home() {
-        return "home";
-    }
 }

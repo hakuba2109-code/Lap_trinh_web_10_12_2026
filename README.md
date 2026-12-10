@@ -11,7 +11,7 @@ Project bai tap ngay **10/12/2026**: implements login/logout/register bang **Spr
 ```properties
 spring.datasource.url=jdbc:postgresql://localhost:5432/LapTrinhWeb_Ngay_10_12_2026
 spring.datasource.username=postgres
-spring.datasource.password=Trieuphupro2006
+spring.datasource.password=Trieuphupro2006@
 spring.datasource.driver-class-name=org.postgresql.Driver
 spring.jpa.hibernate.ddl-auto=update
 ```
