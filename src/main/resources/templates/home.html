@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Home</title>
+    <meta charset="UTF-8"/>
+    <style>body{font-family:Arial,sans-serif;max-width:600px;margin:50px auto;padding:20px}</style>
+</head>
+<body>
+    <h2>Welcome</h2>
+    <p>Logged in as: <strong th:text="${#authentication.name}">User</strong></p>
+    <p><a href="/dashboard">Dashboard</a></p>
+    <form action="/logout" method="post"><button type="submit">Logout</button></form>
+</body>
+</html>
